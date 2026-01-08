@@ -1,1 +1,1 @@
-My first GitHub practice project
+Learning GitHub with SSH authentication My first GitHub practice project
